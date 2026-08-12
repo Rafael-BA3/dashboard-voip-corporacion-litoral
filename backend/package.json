@@ -1,0 +1,22 @@
+{
+  "name": "corporacion-litoral-voip-api",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/asterisk.js && node --check src/liveCalls.js && node --check src/dashboardData.js && node --check src/operations.js && node --check src/reporting.js && node --check src/systemStatus.js && node --check src/voicemail.js && node --check src/range.js",
+    "test": "node --test src/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "mariadb": "^3.5.2"
+  }
+}

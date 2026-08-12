@@ -1,0 +1,24 @@
+{
+  "name": "corporacion-litoral-voip-dashboard",
+  "version": "1.6.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3000",
+    "test": "node --test *.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^16.2.10",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "overrides": {
+    "nanoid": "^3.3.17",
+    "postcss": "^8.5.23",
+    "sharp": "^0.35.0"
+  }
+}
